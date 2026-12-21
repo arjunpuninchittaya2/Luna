@@ -1,4 +1,4 @@
-Luna 2.1
+Luna 2.2 lol
 ========
 
 Luna is a portable command-line converter of Lua and Python scripts to TNS TI-Nspire documents.  
